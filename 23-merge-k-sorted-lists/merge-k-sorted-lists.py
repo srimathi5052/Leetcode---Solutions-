@@ -31,3 +31,4 @@ class Solution(object):
                 heapq.heappush(heap, (node.next.val, i, node.next))
 
         return dummy.next
+        
