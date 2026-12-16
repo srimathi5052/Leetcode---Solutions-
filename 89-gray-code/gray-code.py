@@ -11,3 +11,4 @@ class Solution(object):
                 result.append(result[j] | (1 << i))
 
         return result
+        
