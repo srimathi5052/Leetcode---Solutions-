@@ -4,6 +4,7 @@ class Solution(object):
         :type s: str
         :rtype: int
         """
+       
         char_set = set()
         left = 0
         max_length = 0
