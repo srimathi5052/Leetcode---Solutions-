@@ -22,4 +22,5 @@ class Solution(object):
             return validate(node.left, low, node.val) and \
                    validate(node.right, node.val, high)
 
+
         return validate(root, None, None)
