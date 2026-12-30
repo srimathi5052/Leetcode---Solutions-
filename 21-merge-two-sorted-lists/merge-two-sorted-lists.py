@@ -28,4 +28,5 @@ class Solution(object):
         else:
             current.next = list2
 
+
         return dummy.next
