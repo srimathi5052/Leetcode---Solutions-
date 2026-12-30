@@ -26,7 +26,7 @@ class Solution(object):
         INT_MAX = 2**31 - 1
 
         if num < INT_MIN:
-            return INT_MIN
+            return INT_MIN         
         if num > INT_MAX:
             return INT_MAX
 
